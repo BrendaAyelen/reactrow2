@@ -25,11 +25,11 @@ function Nav() {
           <Link  to="/carrito">Carrito</Link>
         </div>
       </nav>
-      <main className="contenido">
-      <Outlet />
-      </main>
-    <div/>
-    </div>);
+    <main className="contenido">
+  <Outlet />
+</main>
+</div>)
+
 }
 
 export default Nav;
